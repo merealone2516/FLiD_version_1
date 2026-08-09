@@ -14,7 +14,7 @@ are never needed during training.
 
 ---
 
-## Key Results (5-fold cross-validation, document-identity-disjoint)
+## Key Results(5-fold cross-validation, document-identity-disjoint)
 
 All folds are split by **document identity** (`StratifiedGroupKFold` on
 `face_id`) so no identity — including its augmented/patched variants — appears
